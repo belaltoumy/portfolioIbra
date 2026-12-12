@@ -1,0 +1,42 @@
+/**
+ * VISUAL IDENTITY — edit this file to update the entire website.
+ * Colors sampled from the supplied PDF render; replace with original brand HEX values.
+ * Project artwork retains its own colors.
+ */
+:root {
+  --color-ink: #130f0c;
+  --color-paper: #f7f7f2;
+  --color-white: #ffffff;
+  --color-brand: #343a9c;
+  --color-brand-bright: #a8afff;
+  --color-highlight: #bceaf5;
+  --color-muted: #aaa7a3;
+  --color-line: #39342f;
+  --color-line-light: #deded6;
+  --color-muted-on-paper: #68665e;
+  --color-line-on-brand: #ffffff40;
+  --color-project-surface: #f3f2ed;
+  --color-project-text: #252824;
+  --color-project-muted: #686b65;
+  --color-project-line: #dadcd5;
+
+  --font-body: 'JetBrains Mono', monospace;
+  --font-heading: var(--font-body);
+  --font-size-body: 1rem;
+  --font-size-small: 0.875rem;
+  --font-size-display: clamp(2.5rem, 5.2vw, 5.6rem);
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 5rem;
+  --space-section: clamp(4.5rem, 9vw, 9rem);
+  --page-gutter: clamp(1.25rem, 5vw, 6rem);
+  --content-width: 1440px;
+  --radius-card: 0.25rem;
+  --motion-fast: 200ms;
+  --motion-normal: 500ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
