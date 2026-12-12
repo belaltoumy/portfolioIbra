@@ -1,6 +1,6 @@
 import type { Project } from '../../types/content'
 
-// Artwork selected from the supplied SAJIL folders.
+// NuxtImg reads the single source files directly from originals.
 export default {
   "slug": "sajil",
   "title": "SAJIL",
@@ -14,130 +14,120 @@ export default {
     "Identity System Development"
   ],
   "cover": {
-    "src": "/projects/sajil/showroom.webp",
+    "src": "/projects/sajil/originals/sajil-clean/showroom-clean.webp",
     "alt": "SAJIL showroom exterior and branded signage",
-    "width": 2000,
-    "height": 1277
+    "width": 2804,
+    "height": 1790
   },
   "background": "#153d35",
   "blocks": [
     {
-      "type": "text",
-      "heading": "The approach",
-      "body": "The identity was designed around simplicity, confidence, and movement, establishing a cohesive visual system that performs consistently across digital platforms, physical touchpoints, and brand communications. The design balances professionalism with a modern, technology-driven character.",
-      "label": "The direction",
-      "background": "#153d35",
-      "foreground": "#e8f7f1",
-      "spacing": "generous"
-    },
-    {
       "type": "image",
       "image": {
-        "src": "/projects/sajil/stationery.webp",
+        "src": "/projects/sajil/originals/sajil-clean/stationery-clean.webp",
         "alt": "SAJIL stationery, business cards and brand accessories",
-        "width": 2000,
-        "height": 999
+        "width": 2802,
+        "height": 1400
       },
       "layout": "inset",
       "label": "Identity in the details",
-      "background": "#e9ebe5",
-      "spacing": "generous",
-      "caption": "A consistent signature, from everyday stationery to the smallest brand touchpoint."
+      "caption": "A consistent signature, from everyday stationery to the smallest brand touchpoint.",
+      "span": "full"
     },
     {
       "type": "image-grid",
       "images": [
         {
-          "src": "/projects/sajil/flags.webp",
+          "src": "/projects/sajil/originals/sajil-clean/flags-clean.webp",
           "alt": "SAJIL flags displaying the brand symbol and colours",
-          "width": 2000,
-          "height": 1160
+          "width": 2804,
+          "height": 1626
         },
         {
-          "src": "/projects/sajil/vehicle.webp",
+          "src": "/projects/sajil/originals/sajil-clean/vehicle-livery-clean.webp",
           "alt": "SAJIL vehicle livery in green and turquoise",
-          "width": 2000,
-          "height": 1165
+          "width": 2796,
+          "height": 1628
         }
       ],
-      "layout": "offset",
+      "layout": "split",
       "label": "Made to move",
-      "background": "#153d35",
-      "foreground": "#e8f7f1",
-      "spacing": "generous",
-      "caption": "One visual language. Across streets, spaces and every journey."
+      "caption": "One visual language. Across streets, spaces and every journey.",
+      "span": "half"
     },
     {
       "type": "image",
       "image": {
-        "src": "/projects/sajil/office.webp",
+        "src": "/projects/sajil/originals/sajil-clean/office-lounge-clean.webp",
         "alt": "SAJIL office interior with branded reception wall",
-        "width": 2000,
-        "height": 762
+        "width": 4030,
+        "height": 1536
       },
-      "spacing": "flush"
+      "span": "half",
+      "label": "Branded spaces"
     },
     {
       "type": "image-grid",
       "images": [
         {
-          "src": "/projects/sajil/service-team.webp",
+          "src": "/projects/sajil/originals/sajil-clean/service-team-clean.webp",
           "alt": "SAJIL service team uniform and branded cap",
-          "width": 1600,
-          "height": 1116
+          "width": 2156,
+          "height": 1504
         },
         {
-          "src": "/projects/sajil/concierge.webp",
+          "src": "/projects/sajil/originals/sajil-clean/concierge-clean.webp",
           "alt": "SAJIL concierge service and vehicle handover",
-          "width": 1600,
-          "height": 500
+          "width": 2613,
+          "height": 816
         }
       ],
       "layout": "split",
       "label": "The human touch",
-      "background": "#e9ebe5",
-      "spacing": "generous"
+      "span": "full"
     },
     {
       "type": "image",
       "image": {
-        "src": "/projects/sajil/brand-applications.webp",
+        "src": "/projects/sajil/originals/sajil-clean/brand-applications-board.webp",
         "alt": "SAJIL brand applications across print and digital media",
-        "width": 2000,
-        "height": 1132
+        "width": 2808,
+        "height": 1590
       },
       "layout": "inset",
       "label": "The connected system",
-      "spacing": "generous"
+      "span": "half"
     },
     {
       "type": "image",
       "image": {
-        "src": "/projects/sajil/website.webp",
+        "src": "/projects/sajil/originals/sajil-framed/website-presentation-framed.webp",
         "alt": "SAJIL website design and car booking interface",
-        "width": 2000,
-        "height": 1273
+        "width": 2810,
+        "height": 1788
       },
       "layout": "inset",
       "label": "Digital experience",
-      "background": "#b9eee1",
-      "spacing": "generous"
+      "span": "half"
     },
     {
       "type": "image",
       "image": {
-        "src": "/projects/sajil/social.webp",
+        "src": "/projects/sajil/originals/sajil-clean/social-campaign-board.webp",
         "alt": "SAJIL social media campaign designs",
-        "width": 2000,
-        "height": 1081
+        "width": 2800,
+        "height": 1514
       },
       "layout": "inset",
       "label": "A voice across every channel",
-      "background": "#153d35",
-      "foreground": "#e8f7f1",
-      "spacing": "generous"
+      "span": "full"
     }
   ],
   "accent": "#72e4ce",
-  "introduction": "Confidence in motion. An identity built for every journey."
+  "introduction": "Confidence in motion. An identity built for every journey.",
+  "hero": {
+    "position": "64% 45%",
+    "mobilePosition": "62% 42%"
+  },
+  "approach": "The identity was designed around simplicity, confidence, and movement, establishing a cohesive visual system that performs consistently across digital platforms, physical touchpoints, and brand communications. The design balances professionalism with a modern, technology-driven character."
 } satisfies Project

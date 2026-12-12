@@ -10,7 +10,7 @@ useSeoMeta({
   description: site.description,
   ogTitle: `${site.name} — Brand Strategy & Visual Identity`,
   ogDescription: site.description,
-  ogImage: new URL('/images/ibrahim-hero.webp', config.url).href,
+  ogImage: new URL(site.portraits.hero, config.url).href,
   twitterCard: "summary_large_image",
 });
 </script>
@@ -20,5 +20,6 @@ useSeoMeta({
     <HomeHero />
     <HomeSelectedWork />
     <HomeAbout />
+    <HomeContact />
   </div>
 </template>

@@ -6,6 +6,7 @@ export interface ProjectImage {
 }
 
 export interface ProjectBlockLayout {
+  span?: 'half' | 'full'
   layout?: 'full' | 'inset' | 'split' | 'offset'
   background?: string
   foreground?: string
@@ -32,5 +33,10 @@ export interface Project {
   background: string
   accent?: string
   introduction?: string
+  approach?: string
+  hero?: {
+    position?: string
+    mobilePosition?: string
+  }
   blocks: ProjectBlock[]
 }

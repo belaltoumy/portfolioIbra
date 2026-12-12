@@ -19,11 +19,13 @@ export const site = {
   // Temporary PDF crops. Replace these with your original portraits.
   portraits: {
     hero: '/images/ibrahim-hero.webp',
-    about: '/images/ibrahim-about.webp',
+    about: '/images/ibrahim-about-cutout.png',
   },
-  // Set the original SVG path when supplied. Until then, the header uses text.
-  logo: '',
+  // Supplied transparent blue wordmark.
+  logo: '/brand/ibrahim-logo.webp',
+  logoLight: '/brand/ibrahim-logo-white.webp',
   // Add real contact details here; empty values never render fake links.
-  email: '',
+  email: 'hello@example.com',
+  contactIsPlaceholder: true,
   socialLinks: [] as { label: string; url: string }[],
 }

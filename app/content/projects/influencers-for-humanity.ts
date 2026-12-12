@@ -1,6 +1,6 @@
 import type { Project } from '../../types/content'
 
-// Text adapted from the supplied portfolio. Replace PDF previews with original artwork.
+// NuxtImg reads the single source files directly from originals.
 export default {
   "slug": "influencers-for-humanity",
   "title": "Influencers for Humanity",
@@ -15,26 +15,62 @@ export default {
     "Print & Event Collateral"
   ],
   "cover": {
-    "src": "/projects/influencers-for-humanity/cover.webp",
-    "alt": "Influencers for Humanity — brand presentation",
-    "width": 1600,
-    "height": 900
+    "src": "/projects/influencers-for-humanity/originals/influencers-for-humanity-clean/identity-colours-clean.webp",
+    "alt": "Influencers for Humanity bilingual logo in red, turquoise, yellow and monochrome variants",
+    "width": 1400,
+    "height": 800
   },
   "background": "#412488",
   "blocks": [
     {
-      "type": "text",
-      "heading": "The approach",
-      "body": "Working closely with the creative team, the focus was on extending the visual identity into a comprehensive set of branded assets. Every application was designed to ensure consistency, readability, and a seamless experience before, during, and after the conference."
+      "type": "image",
+      "image": {
+        "src": "/projects/influencers-for-humanity/originals/influencers-for-humanity-clean/conference-stage-clean.webp",
+        "alt": "Influencers for Humanity conference stage with the branded event screen",
+        "width": 1400,
+        "height": 600
+      },
+      "span": "full",
+      "label": "On the shared stage"
+    },
+    {
+      "type": "image-grid",
+      "images": [
+        {
+          "src": "/projects/influencers-for-humanity/originals/influencers-for-humanity-clean/event-badge-clean.webp",
+          "alt": "Influencers for Humanity branded event badge worn on a jacket",
+          "width": 1400,
+          "height": 746
+        },
+        {
+          "src": "/projects/influencers-for-humanity/originals/influencers-for-humanity-clean/interview-backdrop-clean.webp",
+          "alt": "Interview in front of the Influencers for Humanity branded media backdrop",
+          "width": 1400,
+          "height": 800
+        }
+      ],
+      "layout": "split",
+      "label": "Identity, in person",
+      "span": "full"
     },
     {
       "type": "image",
       "image": {
-        "src": "/projects/influencers-for-humanity/detail-01.webp",
-        "alt": "Influencers for Humanity — brand applications and design details",
-        "width": 1600,
-        "height": 900
-      }
+        "src": "/projects/influencers-for-humanity/originals/influencers-for-humanity-clean/partner-wall-clean.webp",
+        "alt": "Illuminated conference partner wall displaying participating organizations",
+        "width": 1400,
+        "height": 670
+      },
+      "layout": "inset",
+      "label": "A shared platform",
+      "span": "full"
     }
-  ]
+  ],
+  "accent": "#45c4bf",
+  "introduction": "One shared purpose. A connected experience across every touchpoint.",
+  "hero": {
+    "position": "65% 50%",
+    "mobilePosition": "58% 50%"
+  },
+  "approach": "Working closely with the creative team, the focus was on extending the visual identity into a comprehensive set of branded assets. Every application was designed to ensure consistency, readability, and a seamless experience before, during, and after the conference."
 } satisfies Project

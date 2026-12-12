@@ -20,8 +20,9 @@
   --color-project-muted: #686b65;
   --color-project-line: #dadcd5;
 
-  --font-body: 'JetBrains Mono', monospace;
+  --font-body: Arial, Helvetica, sans-serif;
   --font-heading: var(--font-body);
+  --font-detail: 'JetBrains Mono', monospace;
   --font-size-body: 1rem;
   --font-size-small: 0.875rem;
   --font-size-display: clamp(2.5rem, 5.2vw, 5.6rem);
@@ -32,7 +33,7 @@
   --space-4: 2rem;
   --space-5: 3rem;
   --space-6: 5rem;
-  --space-section: clamp(4.5rem, 9vw, 9rem);
+  --space-section: clamp(2.75rem, 5vw, 5rem);
   --page-gutter: clamp(1.25rem, 5vw, 6rem);
   --content-width: 1440px;
   --radius-card: 0.25rem;

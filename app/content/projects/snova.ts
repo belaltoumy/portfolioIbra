@@ -1,6 +1,6 @@
 import type { Project } from '../../types/content'
 
-// Artwork selected from the supplied SNOVA folders.
+// NuxtImg reads the single source files directly from originals.
 export default {
   "slug": "snova",
   "title": "SNOVA",
@@ -14,7 +14,7 @@ export default {
     "Packaging Design"
   ],
   "cover": {
-    "src": "/projects/snova/business-cards.webp",
+    "src": "/projects/snova/originals/snova-clean/business-cards-clean.webp",
     "alt": "SNOVA business cards with the wordmark and brand symbol",
     "width": 1344,
     "height": 896
@@ -22,29 +22,24 @@ export default {
   "background": "#615f50",
   "blocks": [
     {
-      "type": "text",
-      "heading": "The approach",
-      "body": "The identity was developed around simplicity, elegance, and comfort, creating a refined visual system that reflects the brand's premium positioning. Every element was designed to deliver a calm, modern, and trustworthy experience while ensuring consistency across future brand applications.",
-      "label": "The direction",
-      "background": "#615f50",
-      "foreground": "#f7f7f2",
-      "spacing": "normal"
-    },
-    {
       "type": "image",
       "image": {
-        "src": "/projects/snova/fabric-label.webp",
+        "src": "/projects/snova/originals/snova-clean/fabric-label-clean.webp",
         "alt": "SNOVA woven brand label on a textured grey fabric",
         "width": 1368,
         "height": 899
       },
       "layout": "inset",
       "label": "Comfort in the details",
-      "background": "#e7e6df",
-      "spacing": "generous",
-      "caption": "The brand symbol woven into the product experience."
+      "caption": "The brand symbol woven into the product experience.",
+      "span": "full"
     }
   ],
   "accent": "#c9c7b9",
-  "introduction": "A quiet expression of comfort."
+  "introduction": "A quiet expression of comfort.",
+  "hero": {
+    "position": "60% 50%",
+    "mobilePosition": "63% 45%"
+  },
+  "approach": "The identity was developed around simplicity, elegance, and comfort, creating a refined visual system that reflects the brand's premium positioning. Every element was designed to deliver a calm, modern, and trustworthy experience while ensuring consistency across future brand applications."
 } satisfies Project
